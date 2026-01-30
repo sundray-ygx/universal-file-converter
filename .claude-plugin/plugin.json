@@ -1,0 +1,22 @@
+{
+  "name": "universal-file-converter",
+  "description": "通用文件格式转换插件，支持 DOCX、XLSX、PPTX、PDF、HTML、Markdown 之间的双向转换",
+  "author": {
+    "name": "Claude Code"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "file-converter",
+    "converter",
+    "docx",
+    "xlsx",
+    "pptx",
+    "pdf",
+    "markdown",
+    "html",
+    "format-conversion"
+  ],
+  "skills": "./skills",
+  "commands": "./commands"
+}

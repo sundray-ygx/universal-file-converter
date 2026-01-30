@@ -1,0 +1,27 @@
+# Universal File Converter - Python Dependencies
+
+# Core dependencies
+mammoth>=1.8.0          # DOCX conversion
+openpyxl>=3.1.2         # XLSX conversion
+python-pptx>=0.6.23     # PPTX conversion
+
+# PDF processing
+pypdf>=3.17.0           # Standard PDF conversion
+pdfplumber>=0.11.0      # Perfect mode PDF conversion
+
+# Markdown and HTML
+markdown>=3.5.0          # Markdown to HTML conversion
+beautifulsoup4>=4.12.0  # HTML parsing
+html2text>=2020.1.16    # HTML to Markdown conversion
+
+# Image processing
+pillow>=10.0.0          # Image handling
+
+# Data processing
+pandas>=2.0.0           # Optional: for advanced XLSX processing
+
+# PDF generation (optional)
+weasyprint>=60.0        # For Markdown/PPTX/DOCX to PDF conversion
+
+# Optional: DOCX generation from Markdown
+# python-docx>=1.0.0    # Uncomment if needed
